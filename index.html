@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ocean Ruin</title>
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500&display=swap" rel="stylesheet">
+<style>
+
+body{
+margin:0;
+font-family:'Orbitron',sans-serif;
+background:linear-gradient(135deg,#001f3f,#003566,#001d3d);
+color:white;
+text-align:center;
+}
+
+.overlay{
+background:rgba(0,0,0,0.5);
+min-height:100vh;
+padding:30px;
+}
+
+h1{
+font-size:28px;
+letter-spacing:2px;
+text-shadow:0 0 15px #00b4ff;
+}
+
+.seed{
+opacity:0.8;
+margin-bottom:30px;
+}
+
+.coord{
+background:rgba(255,255,255,0.05);
+backdrop-filter:blur(10px);
+margin:12px auto;
+padding:14px;
+width:340px;
+display:flex;
+justify-content:space-between;
+align-items:center;
+border:1px solid rgba(255,255,255,0.2);
+border-radius:12px;
+box-shadow:0 0 15px rgba(0,180,255,0.3);
+}
+
+.copy{
+background:linear-gradient(45deg,#00b4ff,#0077ff);
+border:none;
+color:white;
+padding:8px 12px;
+border-radius:8px;
+cursor:pointer;
+font-weight:bold;
+}
+
+.copy:hover{
+transform:scale(1.05);
+}
+
+</style>
+</head>
+<body>
+
+<div class="overlay">
+
+<h1>OCEAN RUIN</h1>
+<div class="seed">Seed: 2988260544902735615</div>
+
+<div class="coord"><span>-536, -472</span><button onclick="copy('-536, -472')" class="copy">Copiar</button></div>
+<div class="coord"><span>-488, -1128</span><button onclick="copy('-488, -1128')" class="copy">Copiar</button></div>
+<div class="coord"><span>-632, -1592</span><button onclick="copy('-632, -1592')" class="copy">Copiar</button></div>
+<div class="coord"><span>-824, -1272</span><button onclick="copy('-824, -1272')" class="copy">Copiar</button></div>
+<div class="coord"><span>-776, -1768</span><button onclick="copy('-776, -1768')" class="copy">Copiar</button></div>
+<div class="coord"><span>-1112, -824</span><button onclick="copy('-1112, -824')" class="copy">Copiar</button></div>
+<div class="coord"><span>-1128, -1480</span><button onclick="copy('-1128, -1480')" class="copy">Copiar</button></div>
+<div class="coord"><span>-520, -3016</span><button onclick="copy('-520, -3016')" class="copy">Copiar</button></div>
+
+</div>
+
+<script>
+function copy(text){
+navigator.clipboard.writeText(text);
+}
+</script>
+
+</body>
+</html>
